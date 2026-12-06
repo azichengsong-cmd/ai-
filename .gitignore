@@ -1,0 +1,18 @@
+# 本地私密配置（含 API Key、个人简历）
+config.ini
+config.ini.bak*
+
+# 个人数据，不提交
+knowledge_base/*
+!knowledge_base/.gitkeep
+records/*
+!records/.gitkeep
+recordings/*
+!recordings/.gitkeep
+
+# 录音/历史/日志
+*.wav
+*.mp3
+*.mp4
+*.db
+*.log
